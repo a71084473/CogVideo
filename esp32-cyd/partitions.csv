@@ -1,0 +1,6 @@
+# Name,   Type, SubType, Offset,   Size
+# app 1.31 MB（韌體約 1.1 MB）；其餘 2.6 MB 給 LittleFS：字型 1.7 MB、網頁、對話記錄
+nvs,      data, nvs,     0x9000,   0x5000
+otadata,  data, ota,     0xe000,   0x2000
+app0,     app,  ota_0,   0x10000,  0x150000
+spiffs,   data, spiffs,  0x160000, 0x2A0000
